@@ -1,0 +1,101 @@
+ body{
+    background: #91ADC8;
+ }
+ .main_div{
+    width: 800px;
+    height: 300px;
+    background-color: aqua;
+}
+.left{
+    width: 50%;
+    height: 300px;
+    background: indianred;
+    float: left;
+}
+.right{
+    width: 50%;
+    height: 300px;
+    background: red;
+    float: left;
+}
+.main_div .left .left{
+    width: 50%;
+    height: 300px;
+    background: green;
+}
+.main_div .left .right{
+    width: 50%;
+    height: 300px;
+    background: rgb(62, 0, 128);
+}
+.main_div .right .top{
+    width: 100%;
+    height: 100px;
+    background: azure;
+}
+.main_div .right .middle{
+    width: 100%;
+    height: 100px;
+    background: #33332E;
+}
+.main_div .right .bottom{
+    width: 100%;
+    height: 100px;
+    background: rgb(8, 229, 229);
+}
+
+
+
+
+
+
+
+
+
+
+/* ============= another part start here man ================== */
+
+.main{
+    width: 900px;
+    height: 300px;
+    background:#5D866C;
+}
+
+.left{
+    width:300px ;
+    height: 300px;
+    background: #d29b10;
+    float: left;
+}
+.middle{
+    width:300px ;
+    height: 300px;
+    background: #10ba49;
+    float: left;
+}
+.right{
+    width:300px ;
+    height: 300px;
+    background: #05bff8;
+    float: left;
+}
+.middle .top{
+    width: 300px;
+    height: 150px;
+    background: palegoldenrod;
+}
+.middle .bottom{
+    width: 300px;
+    height: 150px;
+    background: rgb(28, 234, 9);
+}
+.top .left{
+    width: 50%;
+    height: 100%;
+    background: #A7AAE1;
+}
+.top .right{
+    width: 50%;
+    height: 100%;
+    background: #9b9ee0;
+}
